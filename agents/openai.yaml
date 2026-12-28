@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业宣传片制作"
+  short_description: "用企业资料和实拍素材制作中文宣传片，统筹分镜、动效、配音与成片输出"
+  default_prompt: "用 $corporate-promo 根据我提供的公司资料做一支 60 秒中文企业宣传片。"
